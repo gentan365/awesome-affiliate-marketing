@@ -1,0 +1,2387 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-13",
+  "source": "https://waytoaff.com/affiliate-networks",
+  "license": "CC0-1.0",
+  "total_count": 107,
+  "items": [
+    {
+      "id": "awin",
+      "name": "Awin",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.awin.com",
+      "website_domain": "awin.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲",
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/awin"
+    },
+    {
+      "id": "cj",
+      "name": "CJ Affiliate",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.cj.com",
+      "website_domain": "cj.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Japan & Korea",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "日本韩国",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "amazon"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/cj"
+    },
+    {
+      "id": "rakuten",
+      "name": "Rakuten Advertising",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://rakutenadvertising.com",
+      "website_domain": "rakutenadvertising.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Japan & Korea",
+        "Australia",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "日本韩国",
+        "澳洲",
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/rakuten"
+    },
+    {
+      "id": "admitad",
+      "name": "Admitad",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.admitad.com",
+      "website_domain": "admitad.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "CIS / Russia",
+        "APAC",
+        "Middle East",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "俄罗斯/独联体",
+        "亚太",
+        "中东",
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/admitad"
+    },
+    {
+      "id": "tradedoubler",
+      "name": "Tradedoubler",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.tradedoubler.com",
+      "website_domain": "tradedoubler.com",
+      "regions_en": [
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/tradedoubler"
+    },
+    {
+      "id": "tradetracker",
+      "name": "TradeTracker",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://tradetracker.com",
+      "website_domain": "tradetracker.com",
+      "regions_en": [
+        "Europe",
+        "Middle East",
+        "Latin America",
+        "APAC"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "中东",
+        "拉美",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/tradetracker"
+    },
+    {
+      "id": "avantlink",
+      "name": "AvantLink",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.avantlink.com",
+      "website_domain": "avantlink.com",
+      "regions_en": [
+        "North America",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/avantlink"
+    },
+    {
+      "id": "webgains",
+      "name": "Webgains",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.webgains.com",
+      "website_domain": "webgains.com",
+      "regions_en": [
+        "Europe",
+        "North America"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "北美"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/webgains"
+    },
+    {
+      "id": "a8net",
+      "name": "A8.net",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.a8.net",
+      "website_domain": "a8.net",
+      "regions_en": [
+        "Japan & Korea",
+        "APAC"
+      ],
+      "regions_zh": [
+        "日本韩国",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/a8net"
+    },
+    {
+      "id": "accesstrade",
+      "name": "AccessTrade",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.accesstrade.ne.jp",
+      "website_domain": "accesstrade.ne.jp",
+      "regions_en": [
+        "Japan & Korea",
+        "APAC"
+      ],
+      "regions_zh": [
+        "日本韩国",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/accesstrade"
+    },
+    {
+      "id": "valuecommerce",
+      "name": "ValueCommerce",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.valuecommerce.ne.jp",
+      "website_domain": "valuecommerce.ne.jp",
+      "regions_en": [
+        "Japan & Korea",
+        "APAC"
+      ],
+      "regions_zh": [
+        "日本韩国",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/valuecommerce"
+    },
+    {
+      "id": "cityads",
+      "name": "CityAds",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://cityads.com",
+      "website_domain": "cityads.com",
+      "regions_en": [
+        "CIS / Russia",
+        "Europe"
+      ],
+      "regions_zh": [
+        "俄罗斯/独联体",
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/cityads"
+    },
+    {
+      "id": "linkprice",
+      "name": "LinkPrice",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.linkprice.com",
+      "website_domain": "linkprice.com",
+      "regions_en": [
+        "Japan & Korea",
+        "APAC"
+      ],
+      "regions_zh": [
+        "日本韩国",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/linkprice"
+    },
+    {
+      "id": "ilikeclick",
+      "name": "iLikeClick",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.ilikeclick.com",
+      "website_domain": "ilikeclick.com",
+      "regions_en": [
+        "Japan & Korea",
+        "APAC"
+      ],
+      "regions_zh": [
+        "日本韩国",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/ilikeclick"
+    },
+    {
+      "id": "commission-factory",
+      "name": "Commission Factory",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.commissionfactory.com",
+      "website_domain": "commissionfactory.com",
+      "regions_en": [
+        "Australia",
+        "APAC"
+      ],
+      "regions_zh": [
+        "澳洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/commission-factory"
+    },
+    {
+      "id": "paidonresults",
+      "name": "Paid On Results",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.paidonresults.com",
+      "website_domain": "paidonresults.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/paidonresults"
+    },
+    {
+      "id": "netaffiliation-kwanko",
+      "name": "NetAffiliation (Kwanko)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.kwanko.com",
+      "website_domain": "kwanko.com",
+      "regions_en": [
+        "Europe",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/netaffiliation-kwanko"
+    },
+    {
+      "id": "effiliation",
+      "name": "Effiliation (Effinity)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.effinity.fr",
+      "website_domain": "effinity.fr",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/effiliation"
+    },
+    {
+      "id": "netsalesmedia",
+      "name": "NetSalesMedia",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://netsalesmedia.pl",
+      "website_domain": "netsalesmedia.pl",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/netsalesmedia"
+    },
+    {
+      "id": "afilio",
+      "name": "Afilio",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.afilio.com.br",
+      "website_domain": "afilio.com.br",
+      "regions_en": [
+        "Latin America"
+      ],
+      "regions_zh": [
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/afilio"
+    },
+    {
+      "id": "lomadee",
+      "name": "Lomadee",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.lomadee.com.br",
+      "website_domain": "lomadee.com.br",
+      "regions_en": [
+        "Latin America"
+      ],
+      "regions_zh": [
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/lomadee"
+    },
+    {
+      "id": "soicos",
+      "name": "Soicos",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://soicos.com",
+      "website_domain": "soicos.com",
+      "regions_en": [
+        "Latin America"
+      ],
+      "regions_zh": [
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/soicos"
+    },
+    {
+      "id": "involve-asia",
+      "name": "Involve Asia",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://involve.asia",
+      "website_domain": "involve.asia",
+      "regions_en": [
+        "APAC"
+      ],
+      "regions_zh": [
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/involve-asia"
+    },
+    {
+      "id": "linkhaitao",
+      "name": "LinkHaitao",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.linkhaitao.com",
+      "website_domain": "linkhaitao.com",
+      "regions_en": [
+        "APAC",
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "亚太",
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/linkhaitao"
+    },
+    {
+      "id": "duomai",
+      "name": "多麦联盟 (Duomai)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://home.duomai.com/en",
+      "website_domain": "duomai.com",
+      "regions_en": [
+        "APAC",
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "亚太",
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/duomai"
+    },
+    {
+      "id": "chinesean",
+      "name": "ChineseAN",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.chinesean.com",
+      "website_domain": "chinesean.com",
+      "regions_en": [
+        "APAC"
+      ],
+      "regions_zh": [
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/chinesean"
+    },
+    {
+      "id": "chanet-adways",
+      "name": "成果网 / GANet (by Adways)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.ga-net.com",
+      "website_domain": "ga-net.com",
+      "regions_en": [
+        "APAC",
+        "Japan & Korea"
+      ],
+      "regions_zh": [
+        "亚太",
+        "日本韩国"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/chanet-adways"
+    },
+    {
+      "id": "yiqifa",
+      "name": "亿起发 (Yiqifa)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.yiqifa.com",
+      "website_domain": "yiqifa.com",
+      "regions_en": [
+        "APAC"
+      ],
+      "regions_zh": [
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/yiqifa"
+    },
+    {
+      "id": "linktech",
+      "name": "领克特 (Linktech)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.linktech.cn",
+      "website_domain": "linktech.cn",
+      "regions_en": [
+        "APAC"
+      ],
+      "regions_zh": [
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/linktech"
+    },
+    {
+      "id": "weiyi-union",
+      "name": "唯一联盟 (Weiyi)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.weiyi.com",
+      "website_domain": "weiyi.com",
+      "regions_en": [
+        "APAC"
+      ],
+      "regions_zh": [
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/weiyi-union"
+    },
+    {
+      "id": "arabclicks",
+      "name": "ArabClicks",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.arabclicks.com",
+      "website_domain": "arabclicks.com",
+      "regions_en": [
+        "Middle East"
+      ],
+      "regions_zh": [
+        "中东"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/arabclicks"
+    },
+    {
+      "id": "impact",
+      "name": "impact.com",
+      "category": "platform",
+      "architecture": "hybrid",
+      "official_website": "https://impact.com",
+      "website_domain": "impact.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Japan & Korea",
+        "Australia",
+        "Middle East",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "日本韩国",
+        "澳洲",
+        "中东",
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc",
+        "amazon",
+        "saas"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/impact"
+    },
+    {
+      "id": "partnerize",
+      "name": "Partnerize",
+      "category": "platform",
+      "architecture": "hybrid",
+      "official_website": "https://partnerize.com",
+      "website_domain": "partnerize.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/partnerize"
+    },
+    {
+      "id": "partnerstack",
+      "name": "PartnerStack",
+      "category": "platform",
+      "architecture": "hybrid",
+      "official_website": "https://partnerstack.com",
+      "website_domain": "partnerstack.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "saas"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/partnerstack"
+    },
+    {
+      "id": "everflow",
+      "name": "Everflow",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://www.everflow.io",
+      "website_domain": "everflow.io",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops",
+        "saas"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/everflow"
+    },
+    {
+      "id": "tune",
+      "name": "TUNE (原 HasOffers)",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://www.tune.com",
+      "website_domain": "tune.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Middle East",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "中东",
+        "拉美"
+      ],
+      "scenarios": [
+        "network-ops",
+        "dtc"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/tune"
+    },
+    {
+      "id": "cake",
+      "name": "CAKE (getCAKE)",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://getcake.com",
+      "website_domain": "getcake.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "澳洲"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/cake"
+    },
+    {
+      "id": "rekomi",
+      "name": "Rekomi",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://rekomi.com",
+      "website_domain": "rekomi.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "saas",
+        "dtc"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/rekomi"
+    },
+    {
+      "id": "trackdesk",
+      "name": "Trackdesk",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://trackdesk.com",
+      "website_domain": "trackdesk.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc",
+        "saas",
+        "network-ops"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/trackdesk"
+    },
+    {
+      "id": "affise",
+      "name": "Affise",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://affise.com",
+      "website_domain": "affise.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Middle East",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "中东",
+        "拉美"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/affise"
+    },
+    {
+      "id": "scaleo",
+      "name": "Scaleo",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://www.scaleo.io",
+      "website_domain": "scaleo.io",
+      "regions_en": [
+        "Europe",
+        "North America",
+        "APAC",
+        "Middle East",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "北美",
+        "亚太",
+        "中东",
+        "拉美"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/scaleo"
+    },
+    {
+      "id": "rewardful",
+      "name": "Rewardful",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://www.rewardful.com",
+      "website_domain": "rewardful.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "saas"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/rewardful"
+    },
+    {
+      "id": "firstpromoter",
+      "name": "FirstPromoter",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://firstpromoter.com",
+      "website_domain": "firstpromoter.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "saas"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/firstpromoter"
+    },
+    {
+      "id": "partnero",
+      "name": "Partnero",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://www.partnero.com",
+      "website_domain": "partnero.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "saas",
+        "dtc"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/partnero"
+    },
+    {
+      "id": "tolt",
+      "name": "Tolt",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://tolt.io",
+      "website_domain": "tolt.io",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "saas"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/tolt"
+    },
+    {
+      "id": "tapfiliate",
+      "name": "Tapfiliate",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://tapfiliate.com",
+      "website_domain": "tapfiliate.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "saas",
+        "dtc"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/tapfiliate"
+    },
+    {
+      "id": "reditus",
+      "name": "Reditus",
+      "category": "platform",
+      "architecture": "saas",
+      "official_website": "https://www.getreditus.com",
+      "website_domain": "getreditus.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "saas"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/reditus"
+    },
+    {
+      "id": "amazon-creator-connections",
+      "name": "Amazon Creator Connections",
+      "category": "platform",
+      "architecture": "amazon",
+      "official_website": "https://advertising.amazon.com/solutions/products/creator-connections",
+      "website_domain": "advertising.amazon.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "amazon"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/amazon-creator-connections"
+    },
+    {
+      "id": "levanta",
+      "name": "Levanta",
+      "category": "platform",
+      "architecture": "amazon",
+      "official_website": "https://levanta.io",
+      "website_domain": "levanta.io",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "amazon"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/levanta"
+    },
+    {
+      "id": "cj-marketplaces",
+      "name": "CJ Marketplaces",
+      "category": "platform",
+      "architecture": "amazon",
+      "official_website": "https://www.cj.com",
+      "website_domain": "cj.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "amazon",
+        "enterprise"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/cj-marketplaces"
+    },
+    {
+      "id": "partnerboost",
+      "name": "PartnerBoost",
+      "category": "platform",
+      "architecture": "amazon",
+      "official_website": "https://www.partnerboost.com",
+      "website_domain": "partnerboost.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "amazon"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/partnerboost"
+    },
+    {
+      "id": "archer",
+      "name": "Archer Affiliates",
+      "category": "platform",
+      "architecture": "amazon",
+      "official_website": "https://www.archeraffiliates.com",
+      "website_domain": "archeraffiliates.com",
+      "regions_en": [
+        "North America"
+      ],
+      "regions_zh": [
+        "北美"
+      ],
+      "scenarios": [
+        "amazon"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/archer"
+    },
+    {
+      "id": "wayward",
+      "name": "Wayward",
+      "category": "platform",
+      "architecture": "amazon",
+      "official_website": "https://www.wayward.com",
+      "website_domain": "wayward.com",
+      "regions_en": [
+        "North America"
+      ],
+      "regions_zh": [
+        "北美"
+      ],
+      "scenarios": [
+        "amazon",
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/wayward"
+    },
+    {
+      "id": "goaffpro",
+      "name": "GoAffPro",
+      "category": "plugin",
+      "architecture": "shopify-plugin",
+      "official_website": "https://goaffpro.com",
+      "website_domain": "goaffpro.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/goaffpro"
+    },
+    {
+      "id": "uppromote",
+      "name": "UpPromote",
+      "category": "plugin",
+      "architecture": "shopify-plugin",
+      "official_website": "https://uppromote.com",
+      "website_domain": "uppromote.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/uppromote"
+    },
+    {
+      "id": "refersion",
+      "name": "Refersion",
+      "category": "plugin",
+      "architecture": "shopify-plugin",
+      "official_website": "https://www.refersion.com",
+      "website_domain": "refersion.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/refersion"
+    },
+    {
+      "id": "shopify-collabs",
+      "name": "Shopify Collabs",
+      "category": "plugin",
+      "architecture": "shopify-plugin",
+      "official_website": "https://www.shopify.com/collabs",
+      "website_domain": "shopify.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/shopify-collabs"
+    },
+    {
+      "id": "social-snowball",
+      "name": "Social Snowball",
+      "category": "plugin",
+      "architecture": "shopify-plugin",
+      "official_website": "https://socialsnowball.io",
+      "website_domain": "socialsnowball.io",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/social-snowball"
+    },
+    {
+      "id": "bixgrow",
+      "name": "BixGrow",
+      "category": "plugin",
+      "architecture": "shopify-plugin",
+      "official_website": "https://bixgrow.com",
+      "website_domain": "bixgrow.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": true,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/bixgrow"
+    },
+    {
+      "id": "skimlinks",
+      "name": "Skimlinks",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://skimlinks.com",
+      "website_domain": "skimlinks.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Australia",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "澳洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/skimlinks"
+    },
+    {
+      "id": "flexoffers",
+      "name": "FlexOffers",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.flexoffers.com",
+      "website_domain": "flexoffers.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc",
+        "saas"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/flexoffers"
+    },
+    {
+      "id": "digidip",
+      "name": "Digidip",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://digidip.net",
+      "website_domain": "digidip.net",
+      "regions_en": [
+        "Europe",
+        "North America",
+        "APAC"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "北美",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/digidip"
+    },
+    {
+      "id": "connexity",
+      "name": "Connexity",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.connexity.com",
+      "website_domain": "connexity.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/connexity"
+    },
+    {
+      "id": "sovrn",
+      "name": "Sovrn Commerce",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.sovrn.com/commerce",
+      "website_domain": "sovrn.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Australia",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "澳洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/sovrn"
+    },
+    {
+      "id": "admarketplace",
+      "name": "adMarketplace",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.admarketplace.com",
+      "website_domain": "admarketplace.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/admarketplace"
+    },
+    {
+      "id": "adtraction",
+      "name": "Adtraction",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://adtraction.com",
+      "website_domain": "adtraction.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "saas"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/adtraction"
+    },
+    {
+      "id": "daisycon",
+      "name": "Daisycon",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.daisycon.com",
+      "website_domain": "daisycon.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/daisycon"
+    },
+    {
+      "id": "adcell",
+      "name": "ADCELL",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.adcell.de",
+      "website_domain": "adcell.de",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/adcell"
+    },
+    {
+      "id": "belboon",
+      "name": "belboon",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://belboon.com",
+      "website_domain": "belboon.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/belboon"
+    },
+    {
+      "id": "adcocktail",
+      "name": "ADCocktail",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.adcocktail.com",
+      "website_domain": "adcocktail.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/adcocktail"
+    },
+    {
+      "id": "leadalliance",
+      "name": "LeadAlliance",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.lead-alliance.net",
+      "website_domain": "lead-alliance.net",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/leadalliance"
+    },
+    {
+      "id": "webepartners",
+      "name": "webePartners",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://webepartners.pl",
+      "website_domain": "webepartners.pl",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/webepartners"
+    },
+    {
+      "id": "adrecord",
+      "name": "Adrecord",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.adrecord.com",
+      "website_domain": "adrecord.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/adrecord"
+    },
+    {
+      "id": "linkwise",
+      "name": "Linkwise",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://linkwi.se",
+      "website_domain": "linkwi.se",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/linkwise"
+    },
+    {
+      "id": "inis",
+      "name": "INIS",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://inis.pl",
+      "website_domain": "inis.pl",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/inis"
+    },
+    {
+      "id": "propelbon",
+      "name": "Propelbon",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.propelbon.com",
+      "website_domain": "propelbon.com",
+      "regions_en": [
+        "Europe",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/propelbon"
+    },
+    {
+      "id": "targetcircle",
+      "name": "TargetCircle",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://targetcircle.com",
+      "website_domain": "targetcircle.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "saas"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/targetcircle"
+    },
+    {
+      "id": "convertiser",
+      "name": "Convertiser",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.convertiser.com",
+      "website_domain": "convertiser.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/convertiser"
+    },
+    {
+      "id": "performancehero",
+      "name": "PerformanceHero",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.performanceheroes.de",
+      "website_domain": "performanceheroes.de",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/performancehero"
+    },
+    {
+      "id": "sellaction",
+      "name": "Sellaction",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://sellaction.net",
+      "website_domain": "sellaction.net",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/sellaction"
+    },
+    {
+      "id": "wedare",
+      "name": "WeDare",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://wedare.pl",
+      "website_domain": "wedare.pl",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/wedare"
+    },
+    {
+      "id": "mobility-ads",
+      "name": "Mobility Ads",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://mobility-ads.de",
+      "website_domain": "mobility-ads.de",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/mobility-ads"
+    },
+    {
+      "id": "selecdoo",
+      "name": "Selecdoo",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://selecdoo.com",
+      "website_domain": "selecdoo.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "saas"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/selecdoo"
+    },
+    {
+      "id": "uppr",
+      "name": "Uppr",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://uppr.rocks",
+      "website_domain": "uppr.rocks",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/uppr"
+    },
+    {
+      "id": "primefashionads",
+      "name": "PrimeFashionAds",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.primefashionads.com",
+      "website_domain": "primefashionads.com",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/primefashionads"
+    },
+    {
+      "id": "hvb-techwork",
+      "name": "HVB Techwork",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://hvb-techwork.de",
+      "website_domain": "hvb-techwork.de",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/hvb-techwork"
+    },
+    {
+      "id": "pepperjam",
+      "name": "Pepperjam (Ascend by Partnerize)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.ascendpartner.com",
+      "website_domain": "ascendpartner.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/pepperjam"
+    },
+    {
+      "id": "linkconnector",
+      "name": "LinkConnector",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.linkconnector.com",
+      "website_domain": "linkconnector.com",
+      "regions_en": [
+        "North America"
+      ],
+      "regions_zh": [
+        "北美"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/linkconnector"
+    },
+    {
+      "id": "optimise",
+      "name": "Optimise Media",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.optimisemedia.com",
+      "website_domain": "optimisemedia.com",
+      "regions_en": [
+        "Europe",
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/optimise"
+    },
+    {
+      "id": "affiliate-future",
+      "name": "Affiliate Future",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.affiliatefuture.co.uk",
+      "website_domain": "affiliatefuture.co.uk",
+      "regions_en": [
+        "Europe"
+      ],
+      "regions_zh": [
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/affiliate-future"
+    },
+    {
+      "id": "amazon-associates",
+      "name": "Amazon Associates",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://affiliate-program.amazon.com",
+      "website_domain": "affiliate-program.amazon.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Japan & Korea",
+        "Australia",
+        "Middle East",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "日本韩国",
+        "澳洲",
+        "中东",
+        "亚太"
+      ],
+      "scenarios": [
+        "amazon"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/amazon-associates"
+    },
+    {
+      "id": "ebay-partner-network",
+      "name": "eBay Partner Network (EPN)",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://partnernetwork.ebay.com",
+      "website_domain": "partnernetwork.ebay.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "Australia"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "澳洲"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/ebay-partner-network"
+    },
+    {
+      "id": "artermise",
+      "name": "Artemis Ads (Artermise)",
+      "category": "platform",
+      "architecture": "amazon",
+      "official_website": "https://artemisads.com",
+      "website_domain": "artemisads.com",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "amazon"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/artermise"
+    },
+    {
+      "id": "loyalize",
+      "name": "Loyalize",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://loyalize.com",
+      "website_domain": "loyalize.com",
+      "regions_en": [
+        "North America"
+      ],
+      "regions_zh": [
+        "北美"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/loyalize"
+    },
+    {
+      "id": "adcombo",
+      "name": "AdCombo",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.adcombo.com",
+      "website_domain": "adcombo.com",
+      "regions_en": [
+        "Europe",
+        "CIS / Russia",
+        "APAC",
+        "Latin America",
+        "Middle East"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "俄罗斯/独联体",
+        "亚太",
+        "拉美",
+        "中东"
+      ],
+      "scenarios": [
+        "network-ops",
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/adcombo"
+    },
+    {
+      "id": "moonrover",
+      "name": "Moonrover",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.moonrover.pro",
+      "website_domain": "moonrover.pro",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "拉美"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/moonrover"
+    },
+    {
+      "id": "skynet",
+      "name": "Skynet Media",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://skynet.media",
+      "website_domain": "skynet.media",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/skynet"
+    },
+    {
+      "id": "dgmax-interactive",
+      "name": "DGmax Interactive",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://dgmaxinteractive.com",
+      "website_domain": "dgmaxinteractive.com",
+      "regions_en": [
+        "North America",
+        "Latin America",
+        "Europe",
+        "APAC"
+      ],
+      "regions_zh": [
+        "北美",
+        "拉美",
+        "欧洲",
+        "亚太"
+      ],
+      "scenarios": [
+        "network-ops",
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/dgmax-interactive"
+    },
+    {
+      "id": "paysale",
+      "name": "Paysale",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://paysale.com",
+      "website_domain": "paysale.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "CIS / Russia",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "俄罗斯/独联体",
+        "拉美"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/paysale"
+    },
+    {
+      "id": "glopss",
+      "name": "GLOPSS",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.glopss.com",
+      "website_domain": "glopss.com",
+      "regions_en": [
+        "APAC",
+        "Australia"
+      ],
+      "regions_zh": [
+        "亚太",
+        "澳洲"
+      ],
+      "scenarios": [
+        "network-ops",
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/glopss"
+    },
+    {
+      "id": "adworkmedia",
+      "name": "AdWork Media",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.adworkmedia.com",
+      "website_domain": "adworkmedia.com",
+      "regions_en": [
+        "North America",
+        "Europe",
+        "APAC",
+        "Latin America"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲",
+        "亚太",
+        "拉美"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/adworkmedia"
+    },
+    {
+      "id": "affluxo",
+      "name": "Affluxo",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.affluxo.com",
+      "website_domain": "affluxo.com",
+      "regions_en": [
+        "Latin America"
+      ],
+      "regions_zh": [
+        "拉美"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/affluxo"
+    },
+    {
+      "id": "affiliate-co-za",
+      "name": "Affiliate.co.za",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://affiliate.co.za",
+      "website_domain": "affiliate.co.za",
+      "regions_en": [
+        "Middle East"
+      ],
+      "regions_zh": [
+        "中东"
+      ],
+      "scenarios": [
+        "dtc"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/affiliate-co-za"
+    },
+    {
+      "id": "vcommission",
+      "name": "vCommission",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.vcommission.com",
+      "website_domain": "vcommission.com",
+      "regions_en": [
+        "APAC",
+        "Middle East"
+      ],
+      "regions_zh": [
+        "亚太",
+        "中东"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/vcommission"
+    },
+    {
+      "id": "eficads",
+      "name": "EficAds",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://www.eficads.com",
+      "website_domain": "eficads.com",
+      "regions_en": [
+        "Latin America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "拉美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "dtc",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/eficads"
+    },
+    {
+      "id": "slice",
+      "name": "Slice Digital",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://slice.digital",
+      "website_domain": "slice.digital",
+      "regions_en": [
+        "North America",
+        "Europe"
+      ],
+      "regions_zh": [
+        "北美",
+        "欧洲"
+      ],
+      "scenarios": [
+        "saas",
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/slice"
+    },
+    {
+      "id": "leadgid",
+      "name": "LeadGid",
+      "category": "platform",
+      "architecture": "network",
+      "official_website": "https://leadgid.com",
+      "website_domain": "leadgid.com",
+      "regions_en": [
+        "Europe",
+        "CIS / Russia",
+        "Latin America",
+        "APAC"
+      ],
+      "regions_zh": [
+        "欧洲",
+        "俄罗斯/独联体",
+        "拉美",
+        "亚太"
+      ],
+      "scenarios": [
+        "network-ops"
+      ],
+      "zero_sales_cut": false,
+      "waytoaff_url": "https://waytoaff.com/affiliate-networks/leadgid"
+    }
+  ]
+}

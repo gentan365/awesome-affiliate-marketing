@@ -1,0 +1,108 @@
+id,name,category,architecture,official_website,website_domain,regions_en,regions_zh,scenarios,zero_sales_cut,waytoaff_url
+awin,Awin,platform,network,https://www.awin.com,awin.com,North America; Europe; APAC; Australia; Latin America,北美; 欧洲; 亚太; 澳洲; 拉美,dtc,false,https://waytoaff.com/affiliate-networks/awin
+cj,CJ Affiliate,platform,network,https://www.cj.com,cj.com,North America; Europe; APAC; Japan & Korea; Australia,北美; 欧洲; 亚太; 日本韩国; 澳洲,dtc; amazon,false,https://waytoaff.com/affiliate-networks/cj
+rakuten,Rakuten Advertising,platform,network,https://rakutenadvertising.com,rakutenadvertising.com,North America; Europe; APAC; Japan & Korea; Australia; Latin America,北美; 欧洲; 亚太; 日本韩国; 澳洲; 拉美,dtc,false,https://waytoaff.com/affiliate-networks/rakuten
+admitad,Admitad,platform,network,https://www.admitad.com,admitad.com,North America; Europe; CIS / Russia; APAC; Middle East; Latin America,北美; 欧洲; 俄罗斯/独联体; 亚太; 中东; 拉美,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/admitad
+tradedoubler,Tradedoubler,platform,network,https://www.tradedoubler.com,tradedoubler.com,Europe; APAC,欧洲; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/tradedoubler
+tradetracker,TradeTracker,platform,network,https://tradetracker.com,tradetracker.com,Europe; Middle East; Latin America; APAC,欧洲; 中东; 拉美; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/tradetracker
+avantlink,AvantLink,platform,network,https://www.avantlink.com,avantlink.com,North America; Australia,北美; 澳洲,dtc,false,https://waytoaff.com/affiliate-networks/avantlink
+webgains,Webgains,platform,network,https://www.webgains.com,webgains.com,Europe; North America,欧洲; 北美,dtc,false,https://waytoaff.com/affiliate-networks/webgains
+a8net,A8.net,platform,network,https://www.a8.net,a8.net,Japan & Korea; APAC,日本韩国; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/a8net
+accesstrade,AccessTrade,platform,network,https://www.accesstrade.ne.jp,accesstrade.ne.jp,Japan & Korea; APAC,日本韩国; 亚太,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/accesstrade
+valuecommerce,ValueCommerce,platform,network,https://www.valuecommerce.ne.jp,valuecommerce.ne.jp,Japan & Korea; APAC,日本韩国; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/valuecommerce
+cityads,CityAds,platform,network,https://cityads.com,cityads.com,CIS / Russia; Europe,俄罗斯/独联体; 欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/cityads
+linkprice,LinkPrice,platform,network,https://www.linkprice.com,linkprice.com,Japan & Korea; APAC,日本韩国; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/linkprice
+ilikeclick,iLikeClick,platform,network,https://www.ilikeclick.com,ilikeclick.com,Japan & Korea; APAC,日本韩国; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/ilikeclick
+commission-factory,Commission Factory,platform,network,https://www.commissionfactory.com,commissionfactory.com,Australia; APAC,澳洲; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/commission-factory
+paidonresults,Paid On Results,platform,network,https://www.paidonresults.com,paidonresults.com,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/paidonresults
+netaffiliation-kwanko,NetAffiliation (Kwanko),platform,network,https://www.kwanko.com,kwanko.com,Europe; Latin America,欧洲; 拉美,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/netaffiliation-kwanko
+effiliation,Effiliation (Effinity),platform,network,https://www.effinity.fr,effinity.fr,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/effiliation
+netsalesmedia,NetSalesMedia,platform,network,https://netsalesmedia.pl,netsalesmedia.pl,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/netsalesmedia
+afilio,Afilio,platform,network,https://www.afilio.com.br,afilio.com.br,Latin America,拉美,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/afilio
+lomadee,Lomadee,platform,network,https://www.lomadee.com.br,lomadee.com.br,Latin America,拉美,dtc,false,https://waytoaff.com/affiliate-networks/lomadee
+soicos,Soicos,platform,network,https://soicos.com,soicos.com,Latin America,拉美,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/soicos
+involve-asia,Involve Asia,platform,network,https://involve.asia,involve.asia,APAC,亚太,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/involve-asia
+linkhaitao,LinkHaitao,platform,network,https://www.linkhaitao.com,linkhaitao.com,APAC; North America; Europe,亚太; 北美; 欧洲,dtc,false,https://waytoaff.com/affiliate-networks/linkhaitao
+duomai,多麦联盟 (Duomai),platform,network,https://home.duomai.com/en,duomai.com,APAC; North America; Europe,亚太; 北美; 欧洲,dtc,false,https://waytoaff.com/affiliate-networks/duomai
+chinesean,ChineseAN,platform,network,https://www.chinesean.com,chinesean.com,APAC,亚太,dtc,false,https://waytoaff.com/affiliate-networks/chinesean
+chanet-adways,成果网 / GANet (by Adways),platform,network,https://www.ga-net.com,ga-net.com,APAC; Japan & Korea,亚太; 日本韩国,dtc,false,https://waytoaff.com/affiliate-networks/chanet-adways
+yiqifa,亿起发 (Yiqifa),platform,network,https://www.yiqifa.com,yiqifa.com,APAC,亚太,dtc,false,https://waytoaff.com/affiliate-networks/yiqifa
+linktech,领克特 (Linktech),platform,network,https://www.linktech.cn,linktech.cn,APAC,亚太,dtc,false,https://waytoaff.com/affiliate-networks/linktech
+weiyi-union,唯一联盟 (Weiyi),platform,network,https://www.weiyi.com,weiyi.com,APAC,亚太,dtc,false,https://waytoaff.com/affiliate-networks/weiyi-union
+arabclicks,ArabClicks,platform,network,https://www.arabclicks.com,arabclicks.com,Middle East,中东,dtc,false,https://waytoaff.com/affiliate-networks/arabclicks
+impact,impact.com,platform,hybrid,https://impact.com,impact.com,North America; Europe; APAC; Japan & Korea; Australia; Middle East; Latin America,北美; 欧洲; 亚太; 日本韩国; 澳洲; 中东; 拉美,dtc; amazon; saas,false,https://waytoaff.com/affiliate-networks/impact
+partnerize,Partnerize,platform,hybrid,https://partnerize.com,partnerize.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,dtc; network-ops,true,https://waytoaff.com/affiliate-networks/partnerize
+partnerstack,PartnerStack,platform,hybrid,https://partnerstack.com,partnerstack.com,North America; Europe,北美; 欧洲,saas,false,https://waytoaff.com/affiliate-networks/partnerstack
+everflow,Everflow,platform,saas,https://www.everflow.io,everflow.io,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,dtc; network-ops; saas,true,https://waytoaff.com/affiliate-networks/everflow
+tune,TUNE (原 HasOffers),platform,saas,https://www.tune.com,tune.com,North America; Europe; APAC; Middle East; Latin America,北美; 欧洲; 亚太; 中东; 拉美,network-ops; dtc,true,https://waytoaff.com/affiliate-networks/tune
+cake,CAKE (getCAKE),platform,saas,https://getcake.com,getcake.com,North America; Europe; Australia,北美; 欧洲; 澳洲,network-ops,true,https://waytoaff.com/affiliate-networks/cake
+rekomi,Rekomi,platform,saas,https://rekomi.com,rekomi.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,saas; dtc,true,https://waytoaff.com/affiliate-networks/rekomi
+trackdesk,Trackdesk,platform,saas,https://trackdesk.com,trackdesk.com,North America; Europe; APAC,北美; 欧洲; 亚太,dtc; saas; network-ops,true,https://waytoaff.com/affiliate-networks/trackdesk
+affise,Affise,platform,saas,https://affise.com,affise.com,North America; Europe; APAC; Middle East; Latin America,北美; 欧洲; 亚太; 中东; 拉美,network-ops,true,https://waytoaff.com/affiliate-networks/affise
+scaleo,Scaleo,platform,saas,https://www.scaleo.io,scaleo.io,Europe; North America; APAC; Middle East; Latin America,欧洲; 北美; 亚太; 中东; 拉美,network-ops,true,https://waytoaff.com/affiliate-networks/scaleo
+rewardful,Rewardful,platform,saas,https://www.rewardful.com,rewardful.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,saas,true,https://waytoaff.com/affiliate-networks/rewardful
+firstpromoter,FirstPromoter,platform,saas,https://firstpromoter.com,firstpromoter.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,saas,true,https://waytoaff.com/affiliate-networks/firstpromoter
+partnero,Partnero,platform,saas,https://www.partnero.com,partnero.com,North America; Europe; APAC,北美; 欧洲; 亚太,saas; dtc,true,https://waytoaff.com/affiliate-networks/partnero
+tolt,Tolt,platform,saas,https://tolt.io,tolt.io,North America; Europe; APAC,北美; 欧洲; 亚太,saas,true,https://waytoaff.com/affiliate-networks/tolt
+tapfiliate,Tapfiliate,platform,saas,https://tapfiliate.com,tapfiliate.com,North America; Europe; APAC,北美; 欧洲; 亚太,saas; dtc,true,https://waytoaff.com/affiliate-networks/tapfiliate
+reditus,Reditus,platform,saas,https://www.getreditus.com,getreditus.com,North America; Europe,北美; 欧洲,saas,true,https://waytoaff.com/affiliate-networks/reditus
+amazon-creator-connections,Amazon Creator Connections,platform,amazon,https://advertising.amazon.com/solutions/products/creator-connections,advertising.amazon.com,North America; Europe,北美; 欧洲,amazon,true,https://waytoaff.com/affiliate-networks/amazon-creator-connections
+levanta,Levanta,platform,amazon,https://levanta.io,levanta.io,North America; Europe,北美; 欧洲,amazon,false,https://waytoaff.com/affiliate-networks/levanta
+cj-marketplaces,CJ Marketplaces,platform,amazon,https://www.cj.com,cj.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,amazon; enterprise,false,https://waytoaff.com/affiliate-networks/cj-marketplaces
+partnerboost,PartnerBoost,platform,amazon,https://www.partnerboost.com,partnerboost.com,North America; Europe,北美; 欧洲,amazon,false,https://waytoaff.com/affiliate-networks/partnerboost
+archer,Archer Affiliates,platform,amazon,https://www.archeraffiliates.com,archeraffiliates.com,North America,北美,amazon,true,https://waytoaff.com/affiliate-networks/archer
+wayward,Wayward,platform,amazon,https://www.wayward.com,wayward.com,North America,北美,amazon; dtc,false,https://waytoaff.com/affiliate-networks/wayward
+goaffpro,GoAffPro,plugin,shopify-plugin,https://goaffpro.com,goaffpro.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,dtc,true,https://waytoaff.com/affiliate-networks/goaffpro
+uppromote,UpPromote,plugin,shopify-plugin,https://uppromote.com,uppromote.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,dtc,false,https://waytoaff.com/affiliate-networks/uppromote
+refersion,Refersion,plugin,shopify-plugin,https://www.refersion.com,refersion.com,North America; Europe; Australia,北美; 欧洲; 澳洲,dtc,false,https://waytoaff.com/affiliate-networks/refersion
+shopify-collabs,Shopify Collabs,plugin,shopify-plugin,https://www.shopify.com/collabs,shopify.com,North America; Europe; Australia,北美; 欧洲; 澳洲,dtc,true,https://waytoaff.com/affiliate-networks/shopify-collabs
+social-snowball,Social Snowball,plugin,shopify-plugin,https://socialsnowball.io,socialsnowball.io,North America; Europe; Australia,北美; 欧洲; 澳洲,dtc,false,https://waytoaff.com/affiliate-networks/social-snowball
+bixgrow,BixGrow,plugin,shopify-plugin,https://bixgrow.com,bixgrow.com,North America; Europe; APAC; Australia,北美; 欧洲; 亚太; 澳洲,dtc,true,https://waytoaff.com/affiliate-networks/bixgrow
+skimlinks,Skimlinks,platform,network,https://skimlinks.com,skimlinks.com,North America; Europe; Australia; APAC,北美; 欧洲; 澳洲; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/skimlinks
+flexoffers,FlexOffers,platform,network,https://www.flexoffers.com,flexoffers.com,North America; Europe; APAC,北美; 欧洲; 亚太,dtc; saas,false,https://waytoaff.com/affiliate-networks/flexoffers
+digidip,Digidip,platform,network,https://digidip.net,digidip.net,Europe; North America; APAC,欧洲; 北美; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/digidip
+connexity,Connexity,platform,network,https://www.connexity.com,connexity.com,North America; Europe,北美; 欧洲,dtc,false,https://waytoaff.com/affiliate-networks/connexity
+sovrn,Sovrn Commerce,platform,network,https://www.sovrn.com/commerce,sovrn.com,North America; Europe; Australia; APAC,北美; 欧洲; 澳洲; 亚太,dtc,false,https://waytoaff.com/affiliate-networks/sovrn
+admarketplace,adMarketplace,platform,network,https://www.admarketplace.com,admarketplace.com,North America; Europe,北美; 欧洲,dtc,false,https://waytoaff.com/affiliate-networks/admarketplace
+adtraction,Adtraction,platform,network,https://adtraction.com,adtraction.com,Europe,欧洲,dtc; saas,false,https://waytoaff.com/affiliate-networks/adtraction
+daisycon,Daisycon,platform,network,https://www.daisycon.com,daisycon.com,Europe,欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/daisycon
+adcell,ADCELL,platform,network,https://www.adcell.de,adcell.de,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/adcell
+belboon,belboon,platform,network,https://belboon.com,belboon.com,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/belboon
+adcocktail,ADCocktail,platform,network,https://www.adcocktail.com,adcocktail.com,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/adcocktail
+leadalliance,LeadAlliance,platform,network,https://www.lead-alliance.net,lead-alliance.net,Europe,欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/leadalliance
+webepartners,webePartners,platform,network,https://webepartners.pl,webepartners.pl,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/webepartners
+adrecord,Adrecord,platform,network,https://www.adrecord.com,adrecord.com,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/adrecord
+linkwise,Linkwise,platform,network,https://linkwi.se,linkwi.se,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/linkwise
+inis,INIS,platform,network,https://inis.pl,inis.pl,Europe,欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/inis
+propelbon,Propelbon,platform,network,https://www.propelbon.com,propelbon.com,Europe; Latin America,欧洲; 拉美,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/propelbon
+targetcircle,TargetCircle,platform,network,https://targetcircle.com,targetcircle.com,Europe,欧洲,dtc; saas,false,https://waytoaff.com/affiliate-networks/targetcircle
+convertiser,Convertiser,platform,network,https://www.convertiser.com,convertiser.com,Europe,欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/convertiser
+performancehero,PerformanceHero,platform,network,https://www.performanceheroes.de,performanceheroes.de,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/performancehero
+sellaction,Sellaction,platform,network,https://sellaction.net,sellaction.net,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/sellaction
+wedare,WeDare,platform,network,https://wedare.pl,wedare.pl,Europe,欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/wedare
+mobility-ads,Mobility Ads,platform,network,https://mobility-ads.de,mobility-ads.de,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/mobility-ads
+selecdoo,Selecdoo,platform,network,https://selecdoo.com,selecdoo.com,Europe,欧洲,dtc; saas,false,https://waytoaff.com/affiliate-networks/selecdoo
+uppr,Uppr,platform,network,https://uppr.rocks,uppr.rocks,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/uppr
+primefashionads,PrimeFashionAds,platform,network,https://www.primefashionads.com,primefashionads.com,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/primefashionads
+hvb-techwork,HVB Techwork,platform,network,https://hvb-techwork.de,hvb-techwork.de,Europe,欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/hvb-techwork
+pepperjam,Pepperjam (Ascend by Partnerize),platform,network,https://www.ascendpartner.com,ascendpartner.com,North America; Europe,北美; 欧洲,dtc,false,https://waytoaff.com/affiliate-networks/pepperjam
+linkconnector,LinkConnector,platform,network,https://www.linkconnector.com,linkconnector.com,North America,北美,dtc,false,https://waytoaff.com/affiliate-networks/linkconnector
+optimise,Optimise Media,platform,network,https://www.optimisemedia.com,optimisemedia.com,Europe; APAC; Australia,欧洲; 亚太; 澳洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/optimise
+affiliate-future,Affiliate Future,platform,network,https://www.affiliatefuture.co.uk,affiliatefuture.co.uk,Europe,欧洲,dtc,false,https://waytoaff.com/affiliate-networks/affiliate-future
+amazon-associates,Amazon Associates,platform,network,https://affiliate-program.amazon.com,affiliate-program.amazon.com,North America; Europe; Japan & Korea; Australia; Middle East; APAC,北美; 欧洲; 日本韩国; 澳洲; 中东; 亚太,amazon,false,https://waytoaff.com/affiliate-networks/amazon-associates
+ebay-partner-network,eBay Partner Network (EPN),platform,network,https://partnernetwork.ebay.com,partnernetwork.ebay.com,North America; Europe; Australia,北美; 欧洲; 澳洲,dtc,false,https://waytoaff.com/affiliate-networks/ebay-partner-network
+artermise,Artemis Ads (Artermise),platform,amazon,https://artemisads.com,artemisads.com,North America; Europe,北美; 欧洲,amazon,false,https://waytoaff.com/affiliate-networks/artermise
+loyalize,Loyalize,platform,network,https://loyalize.com,loyalize.com,North America,北美,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/loyalize
+adcombo,AdCombo,platform,network,https://www.adcombo.com,adcombo.com,Europe; CIS / Russia; APAC; Latin America; Middle East,欧洲; 俄罗斯/独联体; 亚太; 拉美; 中东,network-ops; dtc,false,https://waytoaff.com/affiliate-networks/adcombo
+moonrover,Moonrover,platform,network,https://www.moonrover.pro,moonrover.pro,North America; Europe; APAC; Latin America,北美; 欧洲; 亚太; 拉美,network-ops,false,https://waytoaff.com/affiliate-networks/moonrover
+skynet,Skynet Media,platform,network,https://skynet.media,skynet.media,North America; Europe; APAC,北美; 欧洲; 亚太,network-ops,false,https://waytoaff.com/affiliate-networks/skynet
+dgmax-interactive,DGmax Interactive,platform,network,https://dgmaxinteractive.com,dgmaxinteractive.com,North America; Latin America; Europe; APAC,北美; 拉美; 欧洲; 亚太,network-ops; dtc,false,https://waytoaff.com/affiliate-networks/dgmax-interactive
+paysale,Paysale,platform,network,https://paysale.com,paysale.com,North America; Europe; CIS / Russia; Latin America,北美; 欧洲; 俄罗斯/独联体; 拉美,network-ops,false,https://waytoaff.com/affiliate-networks/paysale
+glopss,GLOPSS,platform,network,https://www.glopss.com,glopss.com,APAC; Australia,亚太; 澳洲,network-ops; dtc,false,https://waytoaff.com/affiliate-networks/glopss
+adworkmedia,AdWork Media,platform,network,https://www.adworkmedia.com,adworkmedia.com,North America; Europe; APAC; Latin America,北美; 欧洲; 亚太; 拉美,network-ops,false,https://waytoaff.com/affiliate-networks/adworkmedia
+affluxo,Affluxo,platform,network,https://www.affluxo.com,affluxo.com,Latin America,拉美,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/affluxo
+affiliate-co-za,Affiliate.co.za,platform,network,https://affiliate.co.za,affiliate.co.za,Middle East,中东,dtc,false,https://waytoaff.com/affiliate-networks/affiliate-co-za
+vcommission,vCommission,platform,network,https://www.vcommission.com,vcommission.com,APAC; Middle East,亚太; 中东,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/vcommission
+eficads,EficAds,platform,network,https://www.eficads.com,eficads.com,Latin America; Europe,拉美; 欧洲,dtc; network-ops,false,https://waytoaff.com/affiliate-networks/eficads
+slice,Slice Digital,platform,network,https://slice.digital,slice.digital,North America; Europe,北美; 欧洲,saas; network-ops,false,https://waytoaff.com/affiliate-networks/slice
+leadgid,LeadGid,platform,network,https://leadgid.com,leadgid.com,Europe; CIS / Russia; Latin America; APAC,欧洲; 俄罗斯/独联体; 拉美; 亚太,network-ops,false,https://waytoaff.com/affiliate-networks/leadgid

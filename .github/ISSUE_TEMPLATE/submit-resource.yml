@@ -1,0 +1,53 @@
+name: Submit a Resource / 推荐优质资源
+description: Suggest an affiliate network, tracking tool, directory, or conference to add to this list.
+title: "[Resource] "
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name / 资源名称
+      placeholder: e.g., Impact / Trackdesk / WaytoAff
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL / 官方干净链接
+      description: Must be an active HTTPS URL without utm_*, ref=, or affiliate tracking parameters.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 建议分类
+      options:
+        - Global Hybrid & Partnership Ecosystems
+        - Global & Traditional Affiliate Networks
+        - Regional Powerhouse Networks
+        - Sub-Networks & Commerce Media
+        - Amazon Seller & Off-Site Creator Platforms
+        - SaaS Affiliate Tracking & PRM Software
+        - Shopify & E-Commerce Affiliate Plugins
+        - Affiliate Marketing Agencies (OPM / Agency)
+        - Diagnostics, Link Auditing & Research Tools
+        - Global Affiliate Conferences
+        - Official Documentation & Standards
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-Sentence Description / 一句话客观说明
+      description: Explain what it solves and who it is for (no marketing superlatives).
+      placeholder: Stripe-native affiliate tracking software for recurring SaaS products.
+    validations:
+      required: true
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Affiliation Disclosure / 身份说明
+      options:
+        - label: I am the founder, team member, or representative of this resource (welcome — please be transparent).
+        - label: I am an independent user recommending this resource.

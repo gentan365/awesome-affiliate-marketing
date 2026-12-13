@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-13",
+  "source": "https://waytoaff.com/affiliate-agency-directory",
+  "license": "CC0-1.0",
+  "total_count": 20,
+  "items": [
+    {
+      "slug": "aff-program-hub",
+      "name": "AffProgramHub",
+      "chinese_alias": "艾飞领 · APH",
+      "track": "dual",
+      "hq_location": "中国深圳（服务中国品牌出海）",
+      "regions": [
+        "APAC / 中国品牌出海",
+        "北美 NAM",
+        "欧洲 / 英国 EMEA",
+        "全球 Global"
+      ],
+      "languages": [
+        "中文",
+        "English"
+      ],
+      "official_website": "https://affprogramhub.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/aff-program-hub"
+    },
+    {
+      "slug": "acceleration-partners",
+      "name": "Acceleration Partners",
+      "chinese_alias": "",
+      "track": "dual",
+      "hq_location": "美国波士顿（全球多地区团队）",
+      "regions": [
+        "北美 NAM",
+        "欧洲 / 英国 EMEA",
+        "APAC / 中国品牌出海",
+        "全球 Global"
+      ],
+      "languages": [
+        "English",
+        "多语种本地化团队"
+      ],
+      "official_website": "https://www.accelerationpartners.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/acceleration-partners"
+    },
+    {
+      "slug": "partnercentric",
+      "name": "PartnerCentric",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "美国纽约（New York, NY）",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.partnercentric.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/partnercentric"
+    },
+    {
+      "slug": "gen3-marketing",
+      "name": "Gen3 Marketing",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "美国宾夕法尼亚州 / 英国（北美与欧洲）",
+      "regions": [
+        "北美 NAM",
+        "欧洲 / 英国 EMEA",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://gen3marketing.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/gen3-marketing"
+    },
+    {
+      "slug": "silverbean",
+      "name": "Silverbean",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "英国纽卡斯尔 / 澳大利亚 / 美国",
+      "regions": [
+        "欧洲 / 英国 EMEA",
+        "北美 NAM",
+        "APAC / 中国品牌出海",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.silverbean.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/silverbean"
+    },
+    {
+      "slug": "tinuiti",
+      "name": "Tinuiti",
+      "chinese_alias": "",
+      "track": "dual",
+      "hq_location": "美国纽约（全美多办公室）",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://tinuiti.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/tinuiti"
+    },
+    {
+      "slug": "jebcommerce",
+      "name": "JEBCommerce",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "美国爱达荷州 / 华盛顿州",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.jebcommerce.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/jebcommerce"
+    },
+    {
+      "slug": "am-navigator-llc",
+      "name": "AM Navigator LLC",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "美国（Geno Prussakov 领衔）",
+      "regions": [
+        "北美 NAM",
+        "欧洲 / 英国 EMEA",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.amnavigator.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/am-navigator-llc"
+    },
+    {
+      "slug": "dmi-partners",
+      "name": "DMi Partners",
+      "chinese_alias": "",
+      "track": "dual",
+      "hq_location": "美国费城（Philadelphia, PA）",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.dmipartners.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/dmi-partners"
+    },
+    {
+      "slug": "dreamday",
+      "name": "Dreamday",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "美国加州洛杉矶",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.dreamday.la",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/dreamday"
+    },
+    {
+      "slug": "hamster-garage",
+      "name": "Hamster Garage",
+      "chinese_alias": "",
+      "track": "dual",
+      "hq_location": "美国芝加哥 / 纽约 / 旧金山",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.hamstergarage.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/hamster-garage"
+    },
+    {
+      "slug": "new-engen",
+      "name": "New Engen",
+      "chinese_alias": "原 LT Partners",
+      "track": "dual",
+      "hq_location": "美国西雅图 / 纽约",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.newengen.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/new-engen"
+    },
+    {
+      "slug": "perform-cb",
+      "name": "Perform[cb]",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "美国佛罗里达州（Sarasota, FL）",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.performcb.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/perform-cb"
+    },
+    {
+      "slug": "power-digital",
+      "name": "Power Digital",
+      "chinese_alias": "",
+      "track": "dual",
+      "hq_location": "美国加州圣地亚哥（San Diego, CA）",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://powerdigitalmarketing.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/power-digital"
+    },
+    {
+      "slug": "genie-goals",
+      "name": "Genie Goals",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "英国剑桥 / 伦敦",
+      "regions": [
+        "欧洲 / 英国 EMEA",
+        "北美 NAM"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://www.geniegoals.co.uk",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/genie-goals"
+    },
+    {
+      "slug": "backbone-media",
+      "name": "Backbone Media",
+      "chinese_alias": "",
+      "track": "dual",
+      "hq_location": "美国科罗拉多州卡本代尔 / 丹佛",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://backbonemedia.net",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/backbone-media"
+    },
+    {
+      "slug": "fiat-growth",
+      "name": "Fiat Growth",
+      "chinese_alias": "",
+      "track": "dtc",
+      "hq_location": "美国加州（San Francisco / Los Angeles）",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://fiatgrowth.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/fiat-growth"
+    },
+    {
+      "slug": "front-row-group",
+      "name": "Front Row Group",
+      "chinese_alias": "",
+      "track": "amazon",
+      "hq_location": "美国纽约 / 圣地亚哥",
+      "regions": [
+        "北美 NAM",
+        "欧洲 / 英国 EMEA",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://frontrowgroup.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/front-row-group"
+    },
+    {
+      "slug": "pattern",
+      "name": "Pattern",
+      "chinese_alias": "",
+      "track": "amazon",
+      "hq_location": "美国犹他州（全球多仓与电商运营中心）",
+      "regions": [
+        "北美 NAM",
+        "欧洲 / 英国 EMEA",
+        "APAC / 中国品牌出海",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://pattern.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/pattern"
+    },
+    {
+      "slug": "hawke-media",
+      "name": "Hawke Media",
+      "chinese_alias": "",
+      "track": "dual",
+      "hq_location": "美国加州圣莫尼卡",
+      "regions": [
+        "北美 NAM",
+        "全球 Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "official_website": "https://hawkemedia.com",
+      "waytoaff_url": "https://waytoaff.com/affiliate-agency-directory/hawke-media"
+    }
+  ]
+}
