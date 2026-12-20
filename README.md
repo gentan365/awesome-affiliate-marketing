@@ -16,8 +16,8 @@
 Maintained by **[WaytoAff](https://waytoaff.com/en)** — an independent affiliate marketing intelligence and free diagnostic toolkit. Every third-party resource below uses a clean, direct official URL with zero referral or tracking parameters.
 
 - **Open Datasets**: [107 Affiliate Platforms (CSV)](data/affiliate-networks.csv) · [JSON](data/affiliate-networks.json) · [20 Featured Agencies (CSV)](data/affiliate-agencies-top20.csv) · [JSON](data/affiliate-agencies-top20.json) · [51 Global Conferences 2026–2027 (CSV)](data/conferences-2026-2027.csv) · [JSON](data/conferences-2026-2027.json)
-- **Companion Open-Source Code**: [affiliate-link-decoder](https://github.com/gentan365/affiliate-link-decoder) — zero-dependency Lite CLI & starter JS library for 10 publicly documented affiliate tracking parameters
-- **Live Free Web Tools**: [Affiliate Link Checker](https://waytoaff.com/en/tools/affiliate-link-checker) · [Media & Affiliate POC Finder](https://waytoaff.com/en/tools/poc-finder) · [107 Networks Comparison](https://waytoaff.com/affiliate-networks)
+- **Companion Open-Source Projects**: [awesome-amazon-deal-sites](https://github.com/gentan365/awesome-amazon-deal-sites) (83 curated top independent deal websites across 19 markets for Amazon, Walmart, AliExpress & DTC) · [affiliate-link-decoder](https://github.com/gentan365/affiliate-link-decoder) (zero-dependency Lite CLI & starter JS library for 10 publicly documented affiliate tracking parameters)
+- **Live Free Web Tools**: [Amazon Off-Site Deal Sites](https://waytoaff.com/amazon-deal-sites) · [Affiliate Link Checker](https://waytoaff.com/en/tools/affiliate-link-checker) · [Media & Affiliate POC Finder](https://waytoaff.com/en/tools/poc-finder) · [107 Networks Comparison](https://waytoaff.com/affiliate-networks)
 
 ---
 
