@@ -213,6 +213,7 @@
 - [WaytoAff 品牌联盟平台查询](https://waytoaff.com/tools/brand-affiliate-checker) — 反查竞品 DTC 独立站及亚马逊 ACC 正在合作的联盟平台与佣金区间。
 - [WaytoAff 合作负责人查找 (POC Finder)](https://waytoaff.com/tools/poc-finder) — 输入海外媒体域名，快速定位联盟商务（Affiliate Manager）或编辑联系人。
 - [WaytoAff 红人/合作风险查询](https://waytoaff.com/tools/partner-risk) — 寄样或预付款前免费查海外红人/联盟客的公开争议与避雷记录。
+- [B2B Influencers](https://b2binfluencer.marketing/) — 帮助品牌按主题查找企业服务类通讯和播客，了解品牌提及情况，包括非付费合作。
 - [WaytoAff 品牌词竞价监控](https://waytoaff.com/tools/brand-bidding-monitor) — 排查联盟客是否违规抢投你品牌的 Google 搜索广告位。
 - [Meta Ads Library](https://www.facebook.com/ads/library/) — Meta 官方广告资料库，免费查竞品在投素材与社媒合规情况。
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) — TikTok 官方爆款素材、达人带货与热门商品洞察中心。
