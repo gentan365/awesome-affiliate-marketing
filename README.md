@@ -213,6 +213,7 @@ Practical utilities for decoding tracking chains, finding media contacts, and au
 - [WaytoAff POC Finder](https://waytoaff.com/en/tools/poc-finder) — Free domain lookup to identify affiliate partnership managers and commerce editors at media sites.
 - [WaytoAff Brand Affiliate Checker](https://waytoaff.com/tools/brand-affiliate-checker) — Check which affiliate networks and Amazon Creator Connections footprints a DTC brand uses.
 - [WaytoAff Partner Risk Lookup](https://waytoaff.com/tools/partner-risk) — Pre-partnership risk check to screen overseas influencers and affiliates for public dispute records.
+- [B2B Influencers](https://b2binfluencer.marketing/) — Partnership teams can find B2B newsletters and podcasts by topic and check brand mentions, including unpaid partnerships.
 - [WaytoAff Brand Bidding Monitor](https://waytoaff.com/tools/brand-bidding-monitor) — Detect unauthorized affiliate brand-keyword bidding in search results.
 - [Meta Ads Library](https://www.facebook.com/ads/library/) — Official searchable database of active ads across Meta platforms for creative and compliance review.
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) — Official TikTok insights for top-performing affiliate/shop creatives and product trends.
