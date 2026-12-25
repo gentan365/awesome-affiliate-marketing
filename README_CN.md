@@ -14,7 +14,7 @@
 
 ## 📮 关于本清单
 
-由 **[WaytoAff（联盟营销人的必经之路）](https://waytoaff.com/)** 主理团队（公众号「根谈」）长期维护。清单中所有第三方工具与平台均采用**干净官网直链（零返佣/零追踪参数）**，保持中立客观。
+由 **[WaytoAff（联盟营销人的工作台）](https://waytoaff.com/)** 主理团队（公众号「根谈」）长期维护。清单中所有第三方工具与平台均采用**干净官网直链（零返佣/零追踪参数）**，保持中立客观。
 
 - **开源数据集（直接下载/给 AI 读取）**：[107 家全球联盟平台名录 (CSV)](data/affiliate-networks.csv) · [JSON](data/affiliate-networks.json) ｜ [20 家精选联盟营销服务商 (CSV)](data/affiliate-agencies-top20.csv) · [JSON](data/affiliate-agencies-top20.json) ｜ [51 场全球联盟展会 (CSV)](data/conferences-2026-2027.csv) · [JSON](data/conferences-2026-2027.json)
 - **姊妹开源项目**：[awesome-amazon-deal-sites](https://github.com/gentan365/awesome-amazon-deal-sites)（亚马逊｜沃尔玛｜速卖通｜独立站 2027 精选 83 家头部独立 Deal 站）· [affiliate-link-decoder](https://github.com/gentan365/affiliate-link-decoder)（零依赖开源命令行工具，支持 10 个主流平台公开追踪参数与 UTM 离线解析）
