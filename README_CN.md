@@ -216,6 +216,7 @@
 - [WaytoAff 品牌词竞价监控](https://waytoaff.com/tools/brand-bidding-monitor) — 排查联盟客是否违规抢投你品牌的 Google 搜索广告位。
 - [Meta Ads Library](https://www.facebook.com/ads/library/) — Meta 官方广告资料库，免费查竞品在投素材与社媒合规情况。
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) — TikTok 官方爆款素材、达人带货与热门商品洞察中心。
+- [BestAffiliatePrograms.cc 推广伙伴搜索](https://bestaffiliateprograms.cc/program-owners/find-affiliates) — 帮助品牌查找可能推广其产品的评测网站、通讯和频道，附联系方式与邀请邮件草稿；前三个免费，更多需付费。
 
 ## 📊 深度横评与行业数据库延伸阅读
 

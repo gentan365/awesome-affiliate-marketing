@@ -216,6 +216,7 @@ Practical utilities for decoding tracking chains, finding media contacts, and au
 - [WaytoAff Brand Bidding Monitor](https://waytoaff.com/tools/brand-bidding-monitor) — Detect unauthorized affiliate brand-keyword bidding in search results.
 - [Meta Ads Library](https://www.facebook.com/ads/library/) — Official searchable database of active ads across Meta platforms for creative and compliance review.
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) — Official TikTok insights for top-performing affiliate/shop creatives and product trends.
+- [BestAffiliatePrograms.cc Publisher Search](https://bestaffiliateprograms.cc/program-owners/find-affiliates) — Finds review sites, newsletters and channels that could promote a brand's product, each with a contact and a draft invitation; the first three are free, more are paid.
 
 ## Industry Directories & Reference Benchmarks
 
