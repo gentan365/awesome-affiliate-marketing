@@ -70,6 +70,7 @@ Enterprise platforms unifying affiliate networks, creator partnerships, B2B refe
 - [impact.com](https://impact.com) — Full-lifecycle partnership management platform covering affiliates, creators, referrals, and B2B advocates.
 - [Partnerize](https://partnerize.com) — Enterprise partnership automation and multi-currency global settlement platform.
 - [PartnerStack](https://partnerstack.com) — B2B SaaS ecosystem platform combining affiliate, referral, and reseller channels with a partner marketplace.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 
 ## Global & Traditional Affiliate Networks
 
